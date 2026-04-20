@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>جدول مواعيد شعبة N</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #fffafa; /* خلفية بيضاء مائلة للوردي */
+            display: flex;
+            justify-content: center;
+            padding: 20px;
+            margin: 0;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 750px;
+            background: white;
+            padding: 30px;
+            border-radius: 30px;
+            box-shadow: 0 10px 40px rgba(255, 192, 203, 0.2);
+        }
+
+        h1 {
+            color: #f48fb1; /* وردي متوسط */
+            text-align: center;
+            margin-bottom: 5px;
+            font-size: 1.8em;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: #b0bec5;
+            margin-bottom: 30px;
+            font-size: 0.95em;
+        }
+
+        .item {
+            display: flex;
+            align-items: center;
+            background: #fff5f8; /* وردي خفيف جداً لكل المواد */
+            margin-bottom: 15px;
+            padding: 15px 20px;
+            border-radius: 20px;
+            border: 1px solid #fce4ec;
+            transition: transform 0.2s;
+        }
+
+        .item:hover {
+            transform: scale(1.02);
+        }
+
+        .date-box {
+            background-color: #f8bbd0; /* وردي فاتح للمربعات */
+            color: #880e4f; /* لون خط متناسق */
+            min-width: 100px;
+            padding: 12px;
+            border-radius: 18px;
+            text-align: center;
+            font-size: 0.85em;
+            line-height: 1.4;
+            font-weight: bold;
+        }
+
+        .content {
+            flex-grow: 1;
+            margin-right: 15px;
+        }
+
+        .title {
+            font-weight: bold;
+            color: #444;
+            display: block;
+            margin-bottom: 6px;
+            font-size: 1.05em;
+        }
+
+        .tags {
+            display: flex;
+            gap: 8px;
+        }
+
+        .tag {
+            font-size: 0.7em;
+            padding: 4px 12px;
+            border-radius: 12px;
+            font-weight: bold;
+            background: white;
+            border: 1px solid #f8bbd0;
+            color: #ad1457;
+        }
+
+        .dot {
+            height: 10px;
+            width: 10px;
+            border-radius: 50%;
+            margin-left: 15px;
+            background-color: #f48fb1;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>شعبة N ✨</h1>
+    <p class="subtitle">جدول المواعيد والاختبارات القادمة (ثيم وردي) 🎀</p>
+
+    <div class="item">
+        <div class="dot"></div>
+        <div class="content">
+            <span class="title">واجب يونيت 8 و يونيت 9 📚</span>
+            <div class="tags"><span class="tag">إنجليزي - ENGLISH</span></div>
+        </div>
+        <div class="date-box">٢٣ ابريل<br>الخميس</div>
+    </div>
+
+    <div class="item">
+        <div class="dot"></div>
+        <div class="content">
+            <span class="title">كويز ثاني (البرمجة) 💻</span>
+            <div class="tags"><span class="tag">البرمجة - PROGRAMMING</span></div>
+        </div>
+        <div class="date-box">٢٧ ابريل<br>الاثنين</div>
+    </div>
+
+    <div class="item">
+        <div class="dot"></div>
+        <div class="content">
+            <span class="title">كويز ٤ (آخر المحاضرة) - يونيت ٧ و ٨</span>
+            <div class="tags"><span class="tag">إنجليزي - ENGLISH</span></div>
+        </div>
+        <div class="date-box">٢٧ ابريل<br>الاثنين</div>
+    </div>
+
+    <div class="item">
+        <div class="dot"></div>
+        <div class="content">
+            <span class="title">كويز ٥ (آخر المحاضرة) - يونيت ٩ و ١٠</span>
+            <div class="tags"><span class="tag">إنجليزي - ENGLISH</span></div>
+        </div>
+        <div class="date-box">٢٩ ابريل<br>الاربعاء</div>
+    </div>
+
+    <div class="item">
+        <div class="dot"></div>
+        <div class="content">
+            <span class="title">واجب يونيت ١٠ 🖋️</span>
+            <div class="tags"><span class="tag">إنجليزي - ENGLISH</span></div>
+        </div>
+        <div class="date-box">٣٠ ابريل<br>الخميس</div>
+    </div>
+
+    <div class="item">
+        <div class="dot"></div>
+        <div class="content">
+            <span class="title">حل واجب الرياضيات (آخر يوم) 🔢</span>
+            <div class="tags"><span class="tag">الرياضيات - MATH</span></div>
+        </div>
+        <div class="date-box">٣٠ ابريل<br>الخميس</div>
+    </div>
+
+    <div class="item">
+        <div class="dot"></div>
+        <div class="content">
+            <span class="title">اختبار التعبير + كويز ٦ (يونيت ١١ و ١٢)</span>
+            <div class="tags"><span class="tag">إنجليزي - ENGLISH</span></div>
+        </div>
+        <div class="date-box">٣ مايو<br>الاحد</div>
+    </div>
+
+    <div class="item">
+        <div class="dot"></div>
+        <div class="content">
+            <span class="title">اختبار التحدث 🗣️</span>
+            <div class="tags"><span class="tag">إنجليزي - ENGLISH</span></div>
+        </div>
+        <div class="date-box">٤ مايو<br>الاثنين</div>
+    </div>
+
+    <div class="item">
+        <div class="dot"></div>
+        <div class="content">
+            <span class="title">الاختبار النصفي الثاني (٥:٠٠ - ٧:٠٠ مساءً)</span>
+            <div class="tags"><span class="tag">إنجليزي - ENGLISH</span></div>
+        </div>
+        <div class="date-box">٥ مايو<br>الثلاثاء</div>
+    </div>
+
+    <div class="item">
+        <div class="dot"></div>
+        <div class="content">
+            <span class="title">ميد الرياضيات الثاني 📉</span>
+            <div class="tags"><span class="tag">الرياضيات - MATH</span></div>
+        </div>
+        <div class="date-box">٧ مايو<br>الخميس</div>
+    </div>
+
+</div>
+
+</body>
+</html>
